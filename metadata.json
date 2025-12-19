@@ -1,0 +1,8 @@
+{
+  "name": "CraveDash AI",
+  "description": "A premium food ordering experience powered by Gemini AI. Get personalized recommendations, explore vibrant menus, and manage your cravings with a smart concierge.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
